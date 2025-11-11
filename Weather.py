@@ -14,3 +14,7 @@ tk.Label(root, text="API Key").grid(row=2, column=0); e3 = tk.Entry(root, show="
 tk.Button(root, text="Get Weather", command=get_weather).grid(row=3, columnspan=2)
 l4 = tk.Label(root, text=""); l4.grid(row=4, columnspan=2)
 root.mainloop()
+
+#use api key: 77475c9aa01538f7e82e0c6fa468c65f
+#lat:37.7749
+#lon:122.4194
